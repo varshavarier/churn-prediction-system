@@ -1,0 +1,10 @@
+data:
+  source: "https://raw.githubusercontent.com/IBM/telco-customer-churn-on-icp4d/master/data/Telco-Customer-Churn.csv"
+  target_variable: "Churn"
+  test_size: 0.2
+  random_state: 42
+
+business:
+  customer_lifetime_value: 2500
+  acquisition_cost: 400
+  baseline_churn_rate: 0.26
